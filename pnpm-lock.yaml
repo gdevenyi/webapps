@@ -166,8 +166,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -476,8 +476,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.11
-        version: 1.0.0-rc.11
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -598,8 +598,8 @@ importers:
         specifier: 1.4.20260928
         version: 1.4.20260928
       '@niivue/niivue':
-        specifier: 1.0.0-rc.16
-        version: 1.0.0-rc.16
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -1227,8 +1227,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.9
-        version: 1.0.0-rc.9
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -1258,8 +1258,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -1599,8 +1599,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -1668,8 +1668,8 @@ importers:
         specifier: 1.4.20261114
         version: 1.4.20261114
       '@niivue/niivue':
-        specifier: 1.0.0-rc.11
-        version: 1.0.0-rc.11
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       fflate:
         specifier: 0.8.3
         version: 0.8.3
@@ -1696,8 +1696,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       fflate:
         specifier: ^0.8.3
         version: 0.8.3
@@ -1721,8 +1721,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -1759,8 +1759,8 @@ importers:
         specifier: 1.4.20260909
         version: 1.4.20260909
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -1815,8 +1815,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       '@zarrita/storage':
         specifier: 0.2.0
         version: 0.2.0
@@ -1978,8 +1978,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -2107,8 +2107,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -2296,8 +2296,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       fflate:
         specifier: 0.8.2
         version: 0.8.2
@@ -2463,8 +2463,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       fflate:
         specifier: ^0.8.2
         version: 0.8.3
@@ -2660,8 +2660,8 @@ importers:
         specifier: 0.1.20261018
         version: 0.1.20261018
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -2901,8 +2901,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -2939,8 +2939,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -3021,8 +3021,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -3276,8 +3276,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -3512,8 +3512,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.13
-        version: 1.0.0-rc.13
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       '@niivue/reproin':
         specifier: https://github.com/rordenlab/reproin-rs/releases/download/v0.1.20261030/niivue-reproin-0.1.20261030.tgz
         version: https://github.com/rordenlab/reproin-rs/releases/download/v0.1.20261030/niivue-reproin-0.1.20261030.tgz
@@ -3673,8 +3673,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.14
-        version: 1.0.0-rc.14
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
     devDependencies:
       '@playwright/test':
         specifier: 1.64.0
@@ -4135,8 +4135,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/components
       '@niivue/niivue':
-        specifier: 1.0.0-rc.11
-        version: 1.0.0-rc.11
+        specifier: 1.0.0-rc.33
+        version: 1.0.0-rc.33
       onnxruntime-web:
         specifier: 1.29.0
         version: 1.29.0
@@ -7892,18 +7892,6 @@ packages:
   '@niivue/niivue@0.69.0':
     resolution: {integrity: sha512-YMjQvJgD1W2b7DuoxkwlC4VxbrgIePRJ5qyQzXKxi2v2MBVg285P/CIQyg46oDDGDIcaNlbd+MhtO/edMbXJkA==}
 
-  '@niivue/niivue@1.0.0-rc.11':
-    resolution: {integrity: sha512-qfhi/p5yU4vIHrwmcmFaeMuSGBfdORkjNSrBwT2TjnV29f1SPn2OTHLH+SPROznJWViyjhjefmT9SBX4ye/j4Q==}
-
-  '@niivue/niivue@1.0.0-rc.13':
-    resolution: {integrity: sha512-YpahB/wRst5yPv4fztV7z2fREc99uGyDz5KEMFxowXWtT74y0Df9A/TRotMmpAKxg6g4kWX7wQJY/2rjf7nBBQ==}
-
-  '@niivue/niivue@1.0.0-rc.14':
-    resolution: {integrity: sha512-QJtugUVRxTb0dpOyVxK65ufXK0zF5xp7uMw9S+aIDfXgd6ffJvRSJuqwyfgnNzMwH8TKHE+znApYW00sCiVECQ==}
-
-  '@niivue/niivue@1.0.0-rc.16':
-    resolution: {integrity: sha512-ACDAQtuFzP7OhDEFT9iml57nyd7oqAjMAY3g1UPAt2nCmLtxK66BYF3GxBhQvKYbNyN8jCqJBMVwqAD42bLC5g==}
-
   '@niivue/niivue@1.0.0-rc.186':
     resolution: {integrity: sha512-AMnK3DA+/PRgdkU7YvoYamBL3yMG31c+8OxDfvuOeU4lK6utplcP6mLqj9EO1wbwf9ZIrQ6KjKEsSiibhwjrXw==}
     peerDependencies:
@@ -7914,9 +7902,6 @@ packages:
 
   '@niivue/niivue@1.0.0-rc.33':
     resolution: {integrity: sha512-kcQcqSDCVqnIMvnyCH6MosAS6PoR5es31VQkBVCOwmo3E7FnrbQCfm5HCkYGg7MYu6e0cyhBM9lqtSg7Ym7Jgg==}
-
-  '@niivue/niivue@1.0.0-rc.9':
-    resolution: {integrity: sha512-CPu6+KTONESagpbYn+BF/TWy27twmPgqpLNam9x24tl9XDWKfJTLhkjqBZSCVOyWqu1eYMdJFt/nQeDbTGdWvA==}
 
   '@niivue/nv-ext-drawing@1.0.0-rc.16':
     resolution: {integrity: sha512-8guIVOhLVSTWdiER6J/VKDM1uVnV2X48LM91eSmopIpNQLkwT/8JDODSIw3iyB71kFl4M1dXn4S/DKwGRstjlQ==}
@@ -16026,41 +16011,6 @@ snapshots:
     optionalDependencies:
       '@rollup/rollup-linux-x64-gnu': 4.62.2
 
-  '@niivue/niivue@1.0.0-rc.11':
-    dependencies:
-      cbor-x: 1.6.4
-      clipper2-ts: 2.0.1-18
-      earcut: 3.2.3
-      gl-matrix: 3.4.4
-      nifti-reader-js: 0.8.0
-
-  '@niivue/niivue@1.0.0-rc.13':
-    dependencies:
-      cbor-x: 1.6.4
-      clipper2-ts: 2.0.1-18
-      earcut: 3.2.3
-      gl-matrix: 3.4.4
-      nifti-reader-js: 0.8.0
-      zarrita: 0.7.5
-
-  '@niivue/niivue@1.0.0-rc.14':
-    dependencies:
-      cbor-x: 1.6.4
-      clipper2-ts: 2.0.1-18
-      earcut: 3.2.3
-      gl-matrix: 3.4.4
-      nifti-reader-js: 0.8.0
-      zarrita: 0.7.5
-
-  '@niivue/niivue@1.0.0-rc.16':
-    dependencies:
-      cbor-x: 1.6.4
-      clipper2-ts: 2.0.1-18
-      earcut: 3.2.3
-      gl-matrix: 3.4.4
-      nifti-reader-js: 0.8.0
-      zarrita: 0.7.5
-
   '@niivue/niivue@1.0.0-rc.186(@webgpu/types@0.1.71)':
     dependencies:
       '@webgpu/types': 0.1.71
@@ -16087,14 +16037,6 @@ snapshots:
       gl-matrix: 3.4.4
       nifti-reader-js: 0.8.1
       zarrita: 0.7.5
-
-  '@niivue/niivue@1.0.0-rc.9':
-    dependencies:
-      cbor-x: 1.6.4
-      clipper2-ts: 2.0.1-18
-      earcut: 3.2.3
-      gl-matrix: 3.4.4
-      nifti-reader-js: 0.8.0
 
   '@niivue/nv-ext-drawing@1.0.0-rc.16(@niivue/niivue@1.0.0-rc.26)':
     dependencies:

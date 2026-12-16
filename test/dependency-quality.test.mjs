@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readFile, rm, symlink, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readdir, readFile, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
@@ -35,6 +35,33 @@ function assertUniqueReleaseAgePackages(exclusions) {
 test('release-age exclusions have one entry per exact package name', async () => {
   const workspace = parseYaml(await readFile(new URL('../pnpm-workspace.yaml', import.meta.url), 'utf8'));
   assertUniqueReleaseAgePackages(workspace.minimumReleaseAgeExclude ?? []);
+});
+
+test('no workspace pins a WebGPU-default @niivue/niivue 1.0 prerelease (< 1.0.0-rc.26)', async () => {
+  const offenders = [];
+  for (const dir of ['apps', 'packages']) {
+    const entries = await readdir(new URL(`../${dir}`, import.meta.url), { withFileTypes: true });
+    for (const entry of entries) {
+      if (!entry.isDirectory()) continue;
+      const manifestUrl = new URL(`../${dir}/${entry.name}/package.json`, import.meta.url);
+      let pkg;
+      try {
+        pkg = JSON.parse(await readFile(manifestUrl, 'utf8'));
+      } catch {
+        continue;
+      }
+      for (const section of ['dependencies', 'devDependencies']) {
+        const spec = pkg[section]?.['@niivue/niivue'];
+        const match = typeof spec === 'string' && spec.match(/1\.0\.0-rc\.(\d+)/);
+        if (match && Number(match[1]) < 26) offenders.push(`${dir}/${entry.name}: ${spec}`);
+      }
+    }
+  }
+  assert.deepEqual(
+    offenders,
+    [],
+    'NiiVue 1.0.0-rc.<26 defaults to WebGPU, which causes DMA-BUF tiling corruption on Intel Xe2 Linux ANGLE-GL; use 1.0.0-rc.26 or newer',
+  );
 });
 
 test('release-age exclusions reject shadowed versions and accept unions and distinct patterns', () => {
